@@ -49,7 +49,7 @@ class _TransactionFormState extends State<TransactionForm> {
             FlatButton(
               onPressed: _submitForm,
               child: Text('Nova Transação'),
-              textColor: Colors.purple,
+              textColor: Theme.of(context).primaryColor,
             )
           ],
         ),
