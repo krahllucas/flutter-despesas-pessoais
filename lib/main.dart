@@ -44,13 +44,13 @@ class _MyHomePageState extends State<MyHomePage> {
       id: 't1',
       title: 'Novo tenis de corrida',
       value: 300.75,
-      date: DateTime.now(),
+      date: DateTime.now().subtract(Duration(days: 3)),
     ),
     Transaction(
       id: 't2',
       title: 'Conta de internet',
       value: 110.99,
-      date: DateTime.now(),
+      date: DateTime.now().subtract(Duration(days: 1)),
     ),
   ];
 
