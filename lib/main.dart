@@ -21,13 +21,19 @@ class ExpensesApp extends StatelessWidget {
                     fontFamily: 'OpenSans',
                     fontSize: 18,
                     fontWeight: FontWeight.w700),
+                button: TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
           appBarTheme: AppBarTheme(
             textTheme: ThemeData.light().textTheme.copyWith(
-                headline6: TextStyle(
+                  headline6: TextStyle(
                     fontFamily: 'OpenSans',
                     fontSize: 20,
-                    fontWeight: FontWeight.w700)),
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
           )),
     );
   }
