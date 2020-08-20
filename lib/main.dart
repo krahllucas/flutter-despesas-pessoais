@@ -88,12 +88,7 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   Widget build(BuildContext context) {
     final appBar = AppBar(
-      title: Text(
-        'Despesas Pessoais',
-        style: TextStyle(
-          fontSize: 20 * MediaQuery.of(context).textScaleFactor,
-        ),
-      ),
+      title: Text('Despesas Pessoais'),
       actions: [
         IconButton(
           icon: Icon(
@@ -115,10 +110,10 @@ class _MyHomePageState extends State<MyHomePage> {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Container(
-                height: avaliableHeight * 0.3,
+                height: avaliableHeight * 0.25,
                 child: Chart(_recentTransactions)),
             Container(
-                height: avaliableHeight * 0.7,
+                height: avaliableHeight * 0.75,
                 child: TransactionList(_transactions, _deleteTransaction)),
           ],
         ),
