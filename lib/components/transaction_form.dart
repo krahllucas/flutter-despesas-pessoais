@@ -1,3 +1,4 @@
+import 'package:expenses/components/adaptive_button.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
@@ -97,11 +98,9 @@ class _TransactionFormState extends State<TransactionForm> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: [
-                  RaisedButton(
+                  AdaptiveButton(
+                    label: 'Nova Transação',
                     onPressed: _submitForm,
-                    child: Text('Nova Transação'),
-                    textColor: Theme.of(context).textTheme.button.color,
-                    color: Theme.of(context).primaryColor,
                   ),
                 ],
               )
