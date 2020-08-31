@@ -1,6 +1,7 @@
+import 'dart:io';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'dart:io';
+
 import 'package:intl/intl.dart';
 
 class AdaptativeDatePicker extends StatelessWidget {
@@ -22,6 +23,7 @@ class AdaptativeDatePicker extends StatelessWidget {
       if (pickedDate == null) {
         return;
       }
+
       onDateChanged(pickedDate);
     });
   }
@@ -42,12 +44,12 @@ class AdaptativeDatePicker extends StatelessWidget {
         : Container(
             height: 70,
             child: Row(
-              children: [
+              children: <Widget>[
                 Expanded(
                   child: Text(
                     selectedDate == null
-                        ? 'Nenhuma data selecionada'
-                        : DateFormat('dd/MM/y').format(selectedDate),
+                        ? 'Nenhum data selecionada!'
+                        : 'Data Selecionada: ${DateFormat('dd/MM/y').format(selectedDate)}',
                   ),
                 ),
                 FlatButton(
@@ -59,7 +61,7 @@ class AdaptativeDatePicker extends StatelessWidget {
                     ),
                   ),
                   onPressed: () => _showDatePicker(context),
-                ),
+                )
               ],
             ),
           );
